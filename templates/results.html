@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Results</title>
+</head>
+<body bgcolor="Red" text="Yellow">
+<h1>🏆 Lottery Results</h1>
+
+{% for prize in prizes %}
+
+<h2>
+
+{{ prize.place }}
+
+</h2>
+
+<p>
+
+Winner:
+{{ prize.winner.name }}
+
+</p>
+
+<p>
+
+Ticket:
+{{ prize.winner.ticket }}
+
+</p>
+
+<p>
+
+Prize:
+{{ prize.amount }}
+
+</p>
+
+<hr>
+
+{% endfor %}
+
+<a href="/">
+
+Start Again
+
+</a>
+
+</body>
+
+</html>

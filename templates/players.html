@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Players</title>
+</head>
+
+<body bgcolor="Red" text="Yellow">
+
+<h1>Purchased Tickets</h1>
+
+<ul>
+
+{% for player in players %}
+
+<li>
+
+    {{ player.name }}
+    -
+    Ticket {{ player.ticket }}
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+<br>
+
+<a href="/">Buy More Tickets</a>
+
+<br><br>
+
+<a href="/draw">
+
+Draw Lottery
+
+</a>
+
+</body>
+
+</html>

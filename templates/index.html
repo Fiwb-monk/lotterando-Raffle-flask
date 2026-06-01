@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Lottery Simulator</title>
+</head>
+
+<body bgcolor="Red" text="Yellow">
+
+<h1>🎰 Lottery Simulator</h1>
+
+<form action="/buy" method="POST">
+
+    <label>Name:</label>
+
+    <input
+        type="text"
+        name="name"
+        required>
+
+    <br><br>
+
+    <label>Choose Ticket:</label>
+
+    <select
+        name="ticket">
+
+        {% for ticket in tickets %}
+
+        <option
+            value="{{ ticket }}">
+
+            {{ ticket }}
+
+        </option>
+
+        {% endfor %}
+
+    </select>
+
+    <br><br>
+
+    <button type="submit">
+
+        Buy Ticket
+
+    </button>
+
+</form>
+
+<br>
+
+<a href="/players">
+
+View Players
+
+</a>
+
+</body>
+
+</html>
